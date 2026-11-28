@@ -1,0 +1,64 @@
+.vcs-insp-wrap{--vcs-main:#0d9f86;--vcs-main2:#1fc8ae;--vcs-soft:#e6fbf5;--vcs-line:#cfe9e2;--vcs-text:#0b3d37}
+.vcs-lead{max-width:860px;font-size:14px}
+.vcs-insp-bar{display:flex;gap:10px;align-items:center;flex-wrap:wrap;margin:14px 0;padding:12px;background:var(--vcs-soft);border:1px solid var(--vcs-line);border-radius:12px}
+.vcs-insp-bar select{max-width:280px}
+.vcs-insp-bar #vcs-url{flex:1;min-width:240px}
+.vcs-check{display:inline-flex;align-items:center;gap:6px}
+
+.vcs-status{margin:0 0 12px;padding:10px 14px;border-radius:10px;border:1px solid var(--vcs-line);background:#fff}
+.vcs-status.is-ok{border-color:#9fe0cf;background:#f1fdf9}
+.vcs-status.is-warn{border-color:#f0d58a;background:#fff9e5}
+.vcs-status.is-error{border-color:#f0a8a8;background:#fff2f2;color:#8a1f1f}
+
+.vcs-itabs{display:flex;gap:6px;flex-wrap:wrap;padding:10px 12px;background:var(--vcs-soft);border:1px solid var(--vcs-line);border-bottom:0;border-radius:12px 12px 0 0}
+.vcs-itabs .vcs-tab{padding:7px 16px;border:1px solid transparent;border-radius:999px;background:transparent;color:var(--vcs-text);font-weight:600;font-size:13px;cursor:pointer}
+.vcs-itabs .vcs-tab:hover{background:#fff}
+.vcs-itabs .vcs-tab.is-active{background:var(--vcs-main);color:#fff;box-shadow:0 2px 8px rgba(13,159,134,.35)}
+#vcs-panes{border:1px solid var(--vcs-line);border-radius:0 0 12px 12px;background:#fff}
+.vcs-ipane{display:none;padding:14px}
+.vcs-ipane.is-active{display:block}
+
+.vcs-cmbox .CodeMirror{height:min(68vh,640px);min-height:320px;font-size:12.5px;line-height:1.5;border:1px solid #e2e4e7;border-radius:8px}
+.vcs-hl{background:#fff6bf !important}
+.vcs-toolbar{display:flex;gap:8px;align-items:center;flex-wrap:wrap;margin:0 0 10px}
+.vcs-q{min-width:260px}
+.vcs-pathin{flex:1;min-width:320px}
+
+.vcs-split{display:grid;grid-template-columns:300px 1fr;gap:14px}
+.vcs-list{max-height:70vh;overflow:auto;border:1px solid var(--vcs-line);border-radius:10px}
+.vcs-li{display:flex;gap:9px;align-items:center;padding:8px 10px;border-bottom:1px solid #eef3f1;cursor:pointer}
+.vcs-li:hover{background:#f6fffc}
+.vcs-li.is-active{background:var(--vcs-soft);box-shadow:inset 3px 0 0 var(--vcs-main)}
+.vcs-ico{width:20px;text-align:center}
+.vcs-lbl{display:flex;flex-direction:column;min-width:0}
+.vcs-lbl strong{white-space:nowrap;overflow:hidden;text-overflow:ellipsis;font-size:12.5px}
+.vcs-lbl small{color:#6b7280;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.vcs-dhead{margin:0 0 8px;word-break:break-all}
+.vcs-bdgs{display:flex;gap:6px;flex-wrap:wrap;margin-top:6px}
+.vcs-bdg{display:inline-block;padding:1px 9px;border-radius:999px;background:#eef0f2;color:#3c434a;font-size:11.5px;font-weight:600;margin:0 2px}
+.vcs-bdg.b-green{background:#d9f7ee;color:#065f4e}
+.vcs-bdg.b-blue{background:#e0ecff;color:#1d4ed8}
+.vcs-bdg.b-red{background:#ffe0e0;color:#b32d2e}
+.vcs-extra{margin:10px 0}
+.vcs-extra pre,.vcs-pre{background:#f6f7f7;padding:10px;border-radius:8px;max-height:260px;overflow:auto;white-space:pre-wrap;font-size:12px}
+
+.vcs-ipane .vcs-card{border:1px solid var(--vcs-line);border-radius:10px;padding:2px 16px 14px;margin:0 0 14px;background:#fff}
+.vcs-ipane .vcs-card h3{color:var(--vcs-text);margin:12px 0 8px}
+.vcs-t td,.vcs-t th{font-size:12.5px;vertical-align:top;word-break:break-word}
+.vcs-t code{background:#eef7f5;padding:1px 5px;border-radius:4px}
+.vcs-files{columns:2;margin:0;padding-left:18px}
+.vcs-files li{margin:0 0 3px;word-break:break-all}
+a.vcs-file{font-family:Menlo,Consolas,monospace;font-size:12px}
+.vcs-bad{color:#b32d2e;font-weight:600}
+
+.vcs-tree,.vcs-tree ul{list-style:none;margin:0;padding-left:18px;border-left:1px dashed var(--vcs-line)}
+.vcs-tree{border-left:0;padding-left:0}
+.vcs-tree li{margin:3px 0}
+.vcs-tree summary{cursor:pointer}
+.vcs-tn code{background:var(--vcs-soft);color:var(--vcs-text);padding:1px 7px;border-radius:6px;font-weight:700}
+.vcs-tn small{color:#6b7280;font-family:Menlo,Consolas,monospace}
+.vcs-tn em{color:#50575e}
+
+@media (max-width:960px){.vcs-split{grid-template-columns:1fr}.vcs-files{columns:1}}
+
+#vcs-logbar{margin:0 0 12px;padding:10px 12px;background:#fff;border:1px solid var(--vcs-line);border-radius:10px;gap:8px}
