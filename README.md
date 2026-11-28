@@ -49,8 +49,6 @@ Creado por Darkmicide. Requiere WordPress 5.8+ y PHP 7.4+.
 
 Al desinstalarlo no se borran tus bloques, solo datos temporales. Igual conviene exportar un respaldo desde Herramientas.
 
-Si vienes de una versión anterior (carpeta `vanpururu-code-studio`), desactiva y borra esa copia antes de subir esta. Tus bloques siguen ahí.
-
 ## Bloques
 
 Menú **Code Forge → Añadir bloque**. Cada bloque tiene cuatro pestañas (HTML, CSS, JS, PHP) con resaltado de sintaxis.
